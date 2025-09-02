@@ -1,0 +1,4 @@
+F101,Colombo,Chennai,5
+F102,Colombo,Delhi,3
+F103,Chennai,Mumbai,2
+F104,Mumbai,Colombo,4

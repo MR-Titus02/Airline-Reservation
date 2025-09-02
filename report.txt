@@ -1,0 +1,7 @@
+=== Daily Report ===
+
+Bookings:
+No bookings today.
+
+Cancellations:
+S.Titus,F101
